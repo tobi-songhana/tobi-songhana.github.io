@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>袁朗 Yuan Lang · 个人主页</title>
+  <meta name="description" content="苏州大学 · 未来科学与工程学院 | 机器人自主导航与控制 · 嵌入式实车系统工程" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --dim: #64748b;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --code-bg: #f1f5f9;
+      --ok: #059669;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --dim: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --accent-soft: #172554;
+        --code-bg: #1e293b;
+        --ok: #34d399;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      color: var(--muted);
+      margin: 0 0 10px;
+      font-size: 1rem;
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      font-size: 0.82rem;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+    }
+    .links { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .btn {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    section { margin-top: 32px; }
+    h2 {
+      font-size: 1.25rem;
+      margin: 0 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      border-radius: 2px;
+      background: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    .card h3 { margin: 0 0 4px; font-size: 1.08rem; }
+    .meta { color: var(--dim); font-size: 0.88rem; margin-bottom: 10px; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 6px; color: var(--muted); }
+    li strong { color: var(--text); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--code-bg);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 0.9rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    th { color: var(--dim); font-weight: 600; font-size: 0.82rem; }
+    .ok { color: var(--ok); font-weight: 600; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .skill-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .skill-box strong { display: block; margin-bottom: 4px; font-size: 0.92rem; }
+    .skill-box span { color: var(--muted); font-size: 0.86rem; }
+    footer {
+      margin-top: 44px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--dim);
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>袁朗 <span style="font-weight:400;color:var(--dim);font-size:1.3rem;">Yuan Lang</span></h1>
+        <p class="sub">苏州大学 · 未来科学与工程学院</p>
+        <div class="tags">
+          <span class="tag">机器人自主导航与控制</span>
+          <span class="tag">嵌入式实车系统</span>
+          <span class="tag">ROS / ROS 2</span>
+          <span class="tag">Python / C++</span>
+        </div>
+      </div>
+      <div class="links">
+        <a class="btn" href="https://github.com/tobi-songhana" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="btn" href="mailto:243991225+tobi-songhana@users.noreply.github.com">Email</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>代表项目</h2>
+
+      <article class="card">
+        <h3>2026 iCAN “集思杯”全国总决赛 · TianRacer T110 自主竞速与巡检系统</h3>
+        <div class="meta">队名：阔野，照环御辙 · ROS Noetic / Gazebo → ROS 2 Humble / RDK X5 · 单线激光雷达 + IMU</div>
+        <ul>
+          <li><strong>底层通信排障</strong>：排查并合入官方 PR #9 <code>raw mode</code> 修复底盘串口 <code>serial.cpp</code>，根治 <code>BCC error</code>（实验室基线 <code>BCC = 0</code>，60 s 零断流，从 <code>8.91</code> 圈提升至 <code>10.68</code> 圈）。</li>
+          <li><strong>真车物理辨识与抗打滑架构</strong>：基于 9 轮实车 <code>_raw.npz</code> 辨识出木地板真实持续制动仅 <code>2.55 m/s²</code>、打滑时 <code>/odom</code> 航向虚高 <code>1.66×</code> 与队旗 <code>±135°</code> 盲区；屏蔽失真 <code>/odom</code>，转向纯雷达 + IMU 协同定位与 <code>v_slip</code> 保守滑行衰减。</li>
+          <li><strong>控制算法演进</strong>：实现二段式 <code>Arc+Straight Exit</code> 几何扫掠反应式控制（RDK X5 <code>p95 = 10.8 ms</code>）、预烘焙建图快线 <code>map_pp</code>（冷启动 <code>54 s → 0.925 s</code>，连跑 13 圈 <code>13.00 s</code>）与 <code>GO V2</code> 同帧静止几何预判（首拍回调中位 <code>21.7→13.1 ms</code> / <code>9.97→3.22 ms</code>）。</li>
+          <li><strong>自主巡检闭环演示</strong>：完成出库 → 避障 → 工件前停稳核查 → 窄道多段掉头 → 返程定位 → 精确倒车入库；按 URDF 统一雷达前移偏置 <code>LIDAR_X = 0.224 m</code>，根治倒车入库 ~40 cm 定位偏差。</li>
+          <li><strong>数据驱动的工程取舍</strong>：10 圈全分辨率对抗审计发现新增 <code>overtake_assist</code> 反而使完赛率从 <code>34/36</code> 降至 <code>22/36</code> 后果断回退；复盘发现侧后视镜误触发 <code>32.9%</code> 后果断移除。</li>
+        </ul>
+
+        <table>
+          <thead>
+            <tr><th>阶段 / 场景</th><th>方案</th><th>关键指标</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>初赛 · Gazebo 仿真</td><td>纯跟踪 + 曲率前馈 + 速度包络</td><td>5 圈最优 <span class="ok">67.18 s</span>（11 圈零翻）</td></tr>
+            <tr><td>11/22 实验室瓷砖地</td><td><code>ftg_duel v1.0</code>（<code>2.2 / a3.5</code>）</td><td>60 s 跑 <span class="ok">10.68 圈</span>（<code>5.61 s/圈</code>，0 撞）</td></tr>
+            <tr><td>12/26 体育馆首轮</td><td><code>orig</code>（<code>3.0 / a4.0</code>）</td><td>最佳 <code>15.71 s</code></td></tr>
+            <tr><td>12/26 建图快线长跑</td><td><code>map_pp</code>（<code>3.55 / a3.00</code>）</td><td>13 圈，最佳 <span class="ok">13.00 s</span></td></tr>
+            <tr><td>12/27 官方计时榜</td><td><code>ultra V7</code>（<code>3.85 / a2.90</code>）</td><td>官方录入 <span class="ok">0:13.040</span></td></tr>
+            <tr><td>12/27 收官自测</td><td><code>ultra V7 宽墙防甩</code>（<code>3.75 / a2.90</code>）</td><td>13 圈 <code>12.52 s</code>（0 撞） / 最佳 <span class="ok">12.42 s</span></td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/tobi-songhana/school-notice-assistant" target="_blank" rel="noreferrer" style="color:inherit;text-decoration:none;">school-notice-assistant ↗</a></h3>
+        <div class="meta">开源工具 · Public Repository</div>
+        <ul>
+          <li>本地运行的苏州大学公告归档、搜索与群分享工具。</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>技术栈</h2>
+      <div class="grid">
+        <div class="skill-box">
+          <strong>机器人与感知</strong>
+          <span>ROS / ROS 2 Humble、Gazebo、LiDAR / IMU、ICP / 纯雷达协同定位</span>
+        </div>
+        <div class="skill-box">
+          <strong>控制与规划</strong>
+          <span>Pure Pursuit、VFH、MPC、二段式几何扫掠避障、速度包络优化</span>
+        </div>
+        <div class="skill-box">
+          <strong>语言与工程</strong>
+          <span>Python、NumPy、SciPy、C++、Shell、Linux (RDK X5)、Git</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Yuan Lang (tobi-songhana)</span>
+      <span>Hosted on GitHub Pages · Zero-Build Static Template</span>
+    </footer>
+  </div>
+</body>
+</html>
