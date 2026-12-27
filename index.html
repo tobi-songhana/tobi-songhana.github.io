@@ -1,210 +1,46 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>袁朗 Yuan Lang · 个人主页</title>
-  <meta name="description" content="袁朗，苏州大学未来科学与工程学院。关注移动机器人的自主导航与运动控制，参与开发了用于自主竞速、巡检和倒车入库的无人车系统。" />
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --dim: #64748b;
-      --border: #e2e8f0;
-      --accent: #2563eb;
-      --accent-soft: #eff6ff;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b1120;
-        --card: #111827;
-        --text: #f1f5f9;
-        --muted: #cbd5e1;
-        --dim: #94a3b8;
-        --border: #1e293b;
-        --accent: #60a5fa;
-        --accent-soft: #172554;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    .wrap {
-      max-width: 880px;
-      margin: 0 auto;
-      padding: 40px 20px 64px;
-    }
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 20px;
-      flex-wrap: wrap;
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
-    }
-    h1 {
-      margin: 0 0 6px;
-      font-size: 2rem;
-      letter-spacing: -0.02em;
-    }
-    .sub {
-      color: var(--muted);
-      margin: 0 0 10px;
-      font-size: 1rem;
-    }
-    header > div:first-child { flex: 1 1 30rem; }
-    .intro { max-width: 38em; margin: 0; color: var(--muted); line-height: 1.8; }
-    .project-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; }
-    .project-heading time { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
-    .ican .meta { color: var(--muted); }
-    .ican p { margin: 14px 0; max-width: 46em; line-height: 1.8; }
-    .ican li { line-height: 1.8; margin: 9px 0 0; }
-    .ican li::marker { color: var(--accent); }
-    .ican .result { white-space: nowrap; font-variant-numeric: tabular-nums; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    @media (max-width: 640px) {
-      body .wrap { padding: 24px 16px 40px; }
-      body .card { padding: 16px; }
-      header { gap: 14px; }
-      .project-heading { gap: 0; }
-      .ican ul { padding-left: 18px; }
-    }
-    .links { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
-    .btn {
-      display: inline-block;
-      padding: 7px 14px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--text);
-      text-decoration: none;
-      font-size: 0.9rem;
-    }
-    .btn:hover { border-color: var(--accent); color: var(--accent); }
-    section { margin-top: 32px; }
-    h2 {
-      font-size: 1.25rem;
-      margin: 0 0 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    h2::before {
-      content: "";
-      display: inline-block;
-      width: 4px;
-      height: 18px;
-      border-radius: 2px;
-      background: var(--accent);
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px 22px;
-      margin-bottom: 16px;
-    }
-    .card h3 { margin: 0 0 4px; font-size: 1.08rem; }
-    .meta { color: var(--dim); font-size: 0.88rem; margin-bottom: 10px; }
-    ul { margin: 8px 0 0; padding-left: 20px; }
-    li { margin-bottom: 6px; color: var(--muted); }
-    li strong { color: var(--text); }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 12px;
-    }
-    .skill-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 16px;
-    }
-    .skill-box strong { display: block; margin-bottom: 4px; font-size: 0.92rem; }
-    .skill-box span { color: var(--muted); font-size: 0.86rem; }
-    footer {
-      margin-top: 44px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      color: var(--dim);
-      font-size: 0.85rem;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>袁朗 · Yuan Lang</title>
+<meta name="description" content="袁朗，苏州大学未来科学与工程学院。这里放着我和队友做的无人车，还有我给自己写的校园工具。">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#25241f;font:16px/1.8 'PingFang SC','Microsoft YaHei',sans-serif}main{width:min(1120px,88%);margin:auto;min-height:100svh;display:grid;grid-template-columns:34% 58%;justify-content:space-between;align-content:center;padding:clamp(64px,11vh,148px) 0}header{align-self:start;position:sticky;top:66px;padding-top:20px}h1,h2,p{margin:0}h1{font:normal clamp(54px,5.4vw,82px)/1.08 Georgia,'Times New Roman',serif;letter-spacing:-.055em;margin:19px 0 15px}header b{font-size:23px;letter-spacing:.13em;font-weight:600}header p{margin:19px 0 23px;color:#535149}a,summary{color:inherit;text-decoration:underline;text-decoration-color:#ada99d;text-underline-offset:5px;cursor:pointer;width:fit-content}a:hover,summary:hover{color:#aa3917;text-decoration-color:currentColor}a:focus-visible,summary:focus-visible{outline:2px solid #aa3917;outline-offset:5px}a{font-family:Georgia,serif;font-size:18px}a span,summary span{color:#b3421a;font-family:Arial,sans-serif;display:inline-block;text-decoration:none;margin-left:4px}svg{display:block;width:90px;height:auto}video{display:block;width:100%;height:auto;aspect-ratio:912/468;background:#e6e2d9;border-radius:4px}h2{font:normal 32px/1.25 Georgia,serif;letter-spacing:-.03em}article p{margin:8px 0 12px;color:#535149}article+article{border-top:1px solid #d5d2c8;margin-top:31px;padding-top:29px}article+article h2{font:600 22px/1.5 inherit;font-family:inherit;font-weight:600;font-size:22px;letter-spacing:.02em}hgroup{display:flex;justify-content:space-between;align-items:baseline;margin:20px 0 0}time{font:14px Georgia,serif;color:#726f65}summary{list-style:none;font-size:15px}summary::-webkit-details-marker{display:none}details[open] summary span{transform:rotate(45deg)}details p{font-size:15px;margin-top:18px;line-height:1.95}details strong{color:#25241f}article+article hgroup{margin:0}
+@media(max-width:850px){main{grid-template-columns:1fr;max-width:640px;padding:48px 0 72px;gap:40px}header{position:static;padding:0}header p{margin:12px 0}h1{margin:10px 0 6px;font-size:52px}header b{font-size:19px}svg{width:72px}h2{font-size:28px}hgroup{margin-top:16px}article p{font-size:15px}header p{font-size:15px}}
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div>
-        <h1>袁朗 <span style="font-weight:400;color:var(--dim);font-size:1.3rem;">Yuan Lang</span></h1>
-        <p class="sub">苏州大学 · 未来科学与工程学院</p>
-        <p class="intro">我关注移动机器人的路径规划与运动控制。在最近的无人车项目中，我参与了从 Gazebo 仿真到实车调试的全过程，重点是高速过弯和避障。</p>
-      </div>
-      <div class="links">
-        <a class="btn" href="https://github.com/tobi-songhana" target="_blank" rel="noreferrer">GitHub</a>
-        <a class="btn" href="mailto:243991225+tobi-songhana@users.noreply.github.com">Email</a>
-      </div>
-    </header>
-
-    <section>
-      <h2>项目经历</h2>
-
-      <article class="card ican">
-        <div class="project-heading">
-          <h3>无人车自主竞速与巡检系统</h3>
-          <time datetime="2026-12">2026 年 12 月</time>
-        </div>
-        <div class="meta">iCAN 大学生创新创业大赛“集思杯”全国总决赛</div>
-        <p>我和队友用 ROS 2 在 TianRacer T110 上开发了自主竞速与巡检系统。决赛官方单圈成绩为 <strong class="result">13.040 秒</strong>，实车自测最快单圈为 <span class="result">12.42 秒</span>。</p>
-        <ul>
-          <li><strong>竞速控制：</strong>小车在木地板上容易打滑，按原来的刹车距离入弯会冲出赛道。我们分析了 9 轮实车数据，重新估算制动距离，并用激光雷达同时判断弯道和出口直道的通行空间。</li>
-          <li><strong>双车避障：</strong>排查小车无故减速的问题时，我们发现雷达漏点会让它把护栏误认成前车。在 36 组双车仿真中，关闭超车辅助后，无碰撞完成十圈的场次从 22 场增至 34 场。</li>
-          <li><strong>自主巡检：</strong>小车能自主出库、绕障、识别工件，再在窄道掉头返回。为解决掉头后约 40 厘米的定位偏差，我们统一了雷达与车身的坐标系，用出库时保存的点云重新定位车位，实现自动倒车入库。</li>
-        </ul>
-      </article>
-
-      <article class="card">
-        <h3><a href="https://github.com/tobi-songhana/school-notice-assistant" target="_blank" rel="noreferrer" style="color:inherit;text-decoration:none;">school-notice-assistant ↗</a></h3>
-        <div class="meta">开源工具 · Public Repository</div>
-        <ul>
-          <li>本地运行的苏州大学公告归档、搜索与群分享工具。</li>
-        </ul>
-      </article>
-    </section>
-
-    <section>
-      <h2>技术栈</h2>
-      <div class="grid">
-        <div class="skill-box">
-          <strong>机器人与感知</strong>
-          <span>ROS / ROS 2 Humble、Gazebo、LiDAR / IMU、ICP / 纯雷达协同定位</span>
-        </div>
-        <div class="skill-box">
-          <strong>控制与规划</strong>
-          <span>Pure Pursuit、VFH、MPC、二段式几何扫掠避障、速度包络优化</span>
-        </div>
-        <div class="skill-box">
-          <strong>语言与工程</strong>
-          <span>Python、NumPy、SciPy、C++、Shell、Linux (RDK X5)、Git</span>
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      <span>© 2026 Yuan Lang (tobi-songhana)</span>
-      <span>Hosted on GitHub Pages · Zero-Build Static Template</span>
-    </footer>
-  </div>
-</body>
-</html>
+<main>
+<header>
+<svg viewBox="0 0 96 40" aria-hidden="true" shape-rendering="crispEdges">
+<path fill="#25241f" d="M23 23h6v-8h14V9h5V5h12v4h4v6h12V3h3v16h8v4h5v9H23zM6 17h13v2H6zM0 24h15v2H0zM10 31h9v2h-9z"/>
+<path fill="#e85821" d="M26 25h6v-7h42v4h10v4h5v3H26zM48 9h12v4H48z"/><path fill="#fff4ce" d="M33 20h8v3h-8zM54 19h4v5h-4zM61 19h4v5h-4z"/>
+<path fill="#25241f" d="M32 26h3v-3h12v3h3v10h-3v3H35v-3h-3zm35 0h3v-3h12v3h3v10h-3v3H70v-3h-3z"/><path fill="#faf9f5" d="M38 28h6v6h-6zm35 0h6v6h-6z"/>
+</svg>
+<h1>Yuan Lang</h1>
+<b>袁朗</b>
+<p>在苏州大学未来科学与工程学院读书。<br>喜欢折腾小车，也给自己写点小工具。</p>
+<a href="https://github.com/tobi-songhana">GitHub <span aria-hidden="true">↗</span></a>
+</header>
+<section aria-label="作品">
+<article>
+<video muted loop playsinline controls preload="metadata" poster="track.webp" aria-label="实车演示：小车从两个纸箱之间驶出，绕过赛道上的障碍物。无声。" src="track.mp4"></video>
+<hgroup><h2>TianRacer</h2><time datetime="2026-12">2026.12</time></hgroup>
+<p>我和队友带它参加了 iCAN 全国总决赛。除了跑圈，它还会自己倒车入库。</p>
+<details><summary>调车笔记 <span aria-hidden="true">＋</span></summary>
+<p><strong>出弯时，它为什么还在刹车？</strong><br>最开始，我们让小车算一算，按现在的方向一直转下去，还能走多远。结果明明已经到了出口，它却觉得自己快撞上内墙了。后来我们让它再看一眼：如果在这里把方向打直，前面还有多少路？</p>
+<p>到了体育馆又碰上木地板打滑。我们拿实车记录重新算了刹车距离。最后，决赛官方计时是单圈 13.040 秒。</p>
+<p><strong>那两个纸箱就是车位。</strong><br>视频里是另一套巡检程序。出发时，小车会记下两个纸箱的位置。最初它掉头回来，算出的车位总差四十多厘米。原来雷达装在后轴前方 22.4 厘米，转过 180°，偏差就翻了倍。统一用后轴中心做参照后，它才找对了倒车的位置。</p>
+</details>
+</article>
+<article><hgroup><h2>苏大未院公告</h2><time datetime="2026-08">2026.08</time></hgroup>
+<p>把学院和教务处的通知收在一起。找旧通知能搜关键词，转到班群前还能把几条合成一条。</p>
+<a href="https://github.com/tobi-songhana/school-notice-assistant">GitHub <span aria-hidden="true">↗</span></a></article>
+</section>
+</main>
+<script>
+const clip=document.querySelector('video');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData) clip.play().catch(()=>{});
+</script>
+</body></html>
